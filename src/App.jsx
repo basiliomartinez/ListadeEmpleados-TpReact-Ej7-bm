@@ -8,7 +8,6 @@ function App() {
     <>
       <header className="py-3 text-center">
         <h1 className="display-6">Lista de empleados</h1>
-        <h1>HOLA MUNDO</h1>
       </header>
 
       <Container className="my-4">
